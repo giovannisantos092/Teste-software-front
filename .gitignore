@@ -1,0 +1,10 @@
+# Arquivos inúteis
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+node_modules/
+__pycache__/
+*.pyc
+.env
